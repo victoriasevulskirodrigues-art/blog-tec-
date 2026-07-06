@@ -1,1 +1,1 @@
-# blog-tec-
+# blog-tech-
